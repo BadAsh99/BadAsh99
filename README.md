@@ -6,7 +6,7 @@
 
 # Ash Clements `// BadAsh99`
 
-**Sr. SASE & AI Security Consultant — Palo Alto Networks**
+**Sr. Professional Services Consultant, SASE · Palo Alto Networks**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ash_Clements-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ash-clements-75b62b22/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashclements.dev-3B82F6?style=flat-square&logo=hugo&logoColor=white)](https://ashclements.dev)
@@ -29,9 +29,9 @@
 
 ## What I Build
 
-Prisma AIRS gives you the enforcement plane. My lab work lives one layer beneath it — mapping the attack chains, prompt injection vectors, and AI red team scenarios that AIRS is architected to stop. If you want to understand why the product works, build the thing it's defending against.
+My lab work maps the attack chains, prompt injection paths and agent trust boundaries that runtime AI security products like Prisma AIRS are built to stop. If you want to understand why a control works, build the thing it defends against.
 
-**PSC by day. Competition red teamer in Gray Swan's frontier-lab-funded arena. Second place, Protegrity 2026 AI Pipeline Security Challenge.**
+**Professional Services Consultant by day. Gray Swan Arena Winner's Circle. Second place, 2026 Protegrity AI Pipeline Security Hackathon.**
 
 ---
 
@@ -39,12 +39,12 @@ Prisma AIRS gives you the enforcement plane. My lab work lives one layer beneath
 
 | Project | What It Does | Stack |
 |---------|-------------|-------|
-| **[aegis-rag](https://github.com/BadAsh99/aegis-rag)** | Zero-exposure RAG: PII tokenized on ingest, stays tokenized through embed, store and inference. Second place, Protegrity 2026 AI Pipeline Security Challenge | Python · Protegrity DE · MiniLM |
+| **[aegis-rag](https://github.com/BadAsh99/aegis-rag)** | RAG pipeline that tokenizes PII on ingest, so a successful prompt injection walks away with tokens instead of user data. Second place, 2026 Protegrity AI Pipeline Security Hackathon | Python · Protegrity DE · MiniLM |
 | **[panw-multicloud-lab](https://github.com/BadAsh99/panw-multicloud-lab)** | Enterprise network as code: Panorama + PA-VM HA pairs across Azure & GCP, full fabric + AKS/GKE + CI/CD | Terraform · Azure · GCP · K8s |
-| **[badash-killchain](https://github.com/BadAsh99/badash-killchain)** | LLM attack chain mapping, prompt injection, AI red team — AIRS-aligned | Python · Docker · FastAPI |
-| **[LLMGuardT2](https://github.com/BadAsh99/llmguardt2)** | OWASP LLM Top 10 scanner with semantic detection — catches paraphrased attacks | Flask · sentence-transformers · GCP |
-| **[CloudGuard](https://github.com/BadAsh99/cloudguard)** | Read-only cloud misconfiguration scanner — CIS Benchmarks + Terraform remediation | Python · Azure SDK · Docker |
-| **[Firewise AI](https://github.com/BadAsh99/firewise-ai)** | PAN-OS config auditor via natural language — upload XML, ask questions | Streamlit · Gemini · GPT-4 |
+| **[badash-killchain](https://github.com/BadAsh99/badash-killchain)** | Five-service test environment for cross-application prompt injection across agent and RAG trust boundaries, mapped to MITRE ATLAS | Python · Docker · FastAPI |
+| **[LLMGuardT2](https://github.com/BadAsh99/llmguardt2)** | OWASP LLM Top 10 scanner that scores replies by embedding similarity to catch paraphrased attacks | Flask · sentence-transformers · GCP |
+| **[CloudGuard](https://github.com/BadAsh99/cloudguard)** | Read-only misconfiguration and data-exposure scanner for Azure and AWS S3, mapped to CIS Benchmarks | Python · Flask · Azure SDK · boto3 |
+| **[workforce-sentinel](https://github.com/BadAsh99/workforce-sentinel)** | Endpoint security automation demo: posture drift checks, KEV-prioritized vulnerability matching and a declarative SOAR playbook engine | Python (stdlib only) |
 
 ---
 
