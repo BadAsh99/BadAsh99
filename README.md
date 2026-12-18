@@ -1,12 +1,8 @@
 <div align="center">
 
-![BadAsh Security Lab](./banner.jpeg)
-
-<br/>
-
 # Ash Clements `// BadAsh99`
 
-**Sr. Professional Services Consultant, SASE · Palo Alto Networks**
+**Sr. Professional Services Consultant · Palo Alto Networks**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ash_Clements-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ash-clements-75b62b22/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashclements.dev-3B82F6?style=flat-square&logo=hugo&logoColor=white)](https://ashclements.dev)
